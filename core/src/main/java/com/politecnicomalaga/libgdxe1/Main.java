@@ -14,6 +14,10 @@ import java.util.Random;
     de escritorio, de android, de html, etc... se llamarán a los demás objetos de la capa de modelo, vista o controlador
  */
 
+/*  "mejorar la validación de datos de entrada y añadir comentarios Javadoc" */
+
+
+
 /** {@link com.badlogic.gdx.ApplicationListener} implementation shared by all platforms. */
 public class Main extends ApplicationAdapter {
     private SpriteBatch batch; //Es la clase que representa una pantalla donde se pueden pintar imágenes
